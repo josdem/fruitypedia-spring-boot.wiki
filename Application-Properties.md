@@ -6,7 +6,6 @@ In your project's directory, create a file called: `src/main/resources/applicati
 swagger.host=localhost:8080
 spring.data.mongodb.database=jugoterapia
 spring.data.mongodb.host=localhost
-spring.data.mongodb.username=username
-spring.data.mongodb.password=password
+bucket.url=buketImagesUrl
 ```
 

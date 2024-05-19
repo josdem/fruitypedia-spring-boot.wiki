@@ -1,11 +1,24 @@
 ### Configuration
 
-In your project's directory, create a file called: `src/main/resources/application.properties` with this following content:
+In your project's directory, create a file called: `src/main/resources/application.yml` with this following content:
 
-```properties
-swagger.host=localhost:8080
-spring.data.mongodb.database=jugoterapia
-spring.data.mongodb.host=localhost
-bucket.url=buketImagesUrl
+```yaml
+api:
+    bucket-url: https://storage.googleapis.com/jugoterapia/
+    host: localhost
+swagger:
+    server: "http://localhost:8080"
+spring:
+    data:
+        mongodb:
+            #Change the database name and or credentials to match your local setup
+            database: jugoterapia
+            username: jugoterapiaUser
+            password: jugoterapiaPassword
+management:
+    endpoints:
+        web:
+            exposure:
+                include: "health,info"
 ```
 

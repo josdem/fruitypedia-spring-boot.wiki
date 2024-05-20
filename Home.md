@@ -8,3 +8,7 @@ This project uses MongoDB so you need to create an jugoteapia database with user
 ## Configuration
 
 * [Application Properties](Application-Properties)
+
+## Actuator
+
+* [Actuator](https://github.com/josdem/fruitypedia-spring-boot/wiki/Actuator)
